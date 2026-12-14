@@ -7,6 +7,21 @@ can then appear before you reach the rank yourself. Disabling it brings back you
 The change is local only. The client sees a different rank, but the server still has your
 real one.
 
+## Install
+
+1. In game, open `/xlsettings` → Experimental → Custom Plugin Repositories.
+2. Paste this URL, click the + button, then Save:
+
+   ```text
+   https://raw.githubusercontent.com/Icedxuebi/XpertDeliveroo/main/repo.json
+   ```
+
+3. Open `/xlplugins`, search for **xpertdeliveroo** and install it. Updates arrive the same way.
+
+Releases: https://github.com/Icedxuebi/XpertDeliveroo/releases. The current one is
+[v0.1.0.0](https://github.com/Icedxuebi/XpertDeliveroo/releases/tag/v0.1.0.0); its
+`latest.zip` is what the repository URL installs.
+
 ## Use
 
 - `/unlockexpert on`: show your rank as Captain
