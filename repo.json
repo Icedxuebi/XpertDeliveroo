@@ -1,0 +1,23 @@
+[
+  {
+    "Author": "IcedXuebi",
+    "Name": "xpertdeliveroo",
+    "InternalName": "XpertDeliveroo",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "While enabled, the client reads your Grand Company rank as Captain, so the Expert Delivery entry can appear; disabling restores your real rank. /unlockexpert on|off. Adapted from XA Slave (AGPL-3.0-or-later).",
+    "Punchline": "Shows your Grand Company rank as Captain locally, for the Expert Delivery tab.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Icedxuebi/XpertDeliveroo",
+    "Tags": [
+      "grand company",
+      "expert delivery",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "AcceptsFeedback": false,
+    "LastUpdate": 1797224675,
+    "DownloadLinkInstall": "https://github.com/Icedxuebi/XpertDeliveroo/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Icedxuebi/XpertDeliveroo/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Icedxuebi/XpertDeliveroo/releases/latest/download/latest.zip"
+  }
+]
